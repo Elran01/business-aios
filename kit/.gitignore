@@ -1,0 +1,10 @@
+# Keys and private things never leave this computer
+.env
+.env.*
+private/*
+!private/.gitkeep
+inbox/*
+!inbox/.gitkeep
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

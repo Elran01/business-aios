@@ -1,0 +1,35 @@
+{
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "WebSearch",
+      "Bash(bash .claude/tools/check.sh)",
+      "Bash(bash .claude/tools/api.sh GET *)",
+      "Bash(bash .claude/tools/save-key.sh list)",
+      "Bash(bash .claude/skills/visualize/visual.sh *)",
+      "Bash(open dashboard.html)",
+      "Bash(start \"\" dashboard.html)",
+      "Bash(open \"work/*.html\")",
+      "Bash(start \"\" \"work/*.html\")",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git status *)",
+      "Bash(git log *)",
+      "Bash(git diff *)"
+    ],
+    "ask": [
+      "Bash(bash .claude/tools/api.sh POST *)",
+      "Bash(bash .claude/tools/api.sh PUT *)",
+      "Bash(bash .claude/tools/api.sh PATCH *)",
+      "Bash(bash .claude/tools/api.sh DELETE *)",
+      "Bash(git push *)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Edit(.env)"
+    ]
+  }
+}

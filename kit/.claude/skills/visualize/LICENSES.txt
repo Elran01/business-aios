@@ -1,0 +1,3 @@
+The visual pages include these open-source projects, used under their licenses:
+shadcn/ui, React, Recharts, Radix UI, Tailwind CSS, tw-animate-css, clsx, tailwind-merge (MIT); class-variance-authority (Apache-2.0);
+Lucide icons (ISC); Geist font by Vercel (SIL Open Font License 1.1).

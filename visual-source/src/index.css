@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/geist/index.css";
+@custom-variant dark (&:is(.dark *));
+:root{--background:#f7f7f5;--foreground:#191919;--card:#fff;--card-foreground:#191919;--popover:#fff;--popover-foreground:#191919;--secondary:#efefec;--secondary-foreground:#191919;--muted:#efefec;--muted-foreground:#5f5f5f;--accent:#efefec;--accent-foreground:#191919;--destructive:#b32728;--border:#e3e3df;--input:#e3e3df;--good:#006c10;--bad:#b32728;--quiet:#c9ccd1;
+--blue:#257de0;--orange:#f47230;--aqua:#00b894;--yellow:#f2a600;--pink:#ee7fac;--green:#008a17;--violet:#6a4ce2;--red:#ec4647;--on-c1:#fff}
+.dark{color-scheme:dark;--background:#111;--foreground:#efefef;--card:#191919;--card-foreground:#efefef;--popover:#262626;--popover-foreground:#efefef;--secondary:#2a2a2a;--secondary-foreground:#efefef;--muted:#2a2a2a;--muted-foreground:#a6a6a6;--accent:#2a2a2a;--accent-foreground:#efefef;--destructive:#f07f80;--border:#303030;--input:#303030;--good:#3cc951;--bad:#f07f80;--quiet:#54585f;
+--blue:#338ced;--orange:#e76624;--aqua:#00a888;--yellow:#d28e05;--pink:#e24d8b;--green:#0aac23;--violet:#9887ef;--red:#eb6263}
+[data-theme]{--primary:var(--c1);--primary-foreground:var(--on-c1);--ring:var(--c1);--radius:.875rem}
+[data-theme=ocean]{--hero:#0f3d8c;--c1:var(--blue);--c2:var(--orange);--c3:var(--aqua);--c4:var(--yellow);--c5:var(--pink);--c6:var(--green)}
+[data-theme=sunset]{--hero:#9c3508;--c1:var(--orange);--c2:var(--aqua);--c3:var(--yellow);--c4:var(--pink);--c5:var(--green);--c6:var(--violet);--on-c1:#191919}
+[data-theme=mint]{--hero:#005b4a;--c1:var(--aqua);--c2:var(--yellow);--c3:var(--pink);--c4:var(--green);--c5:var(--violet);--c6:var(--red);--on-c1:#191919}
+[data-theme=gold]{--hero:#5f4100;--c1:var(--yellow);--c2:var(--pink);--c3:var(--green);--c4:var(--violet);--c5:var(--red);--c6:var(--blue);--on-c1:#191919}
+[data-theme=rose]{--hero:#8f1f57;--c1:var(--pink);--c2:var(--green);--c3:var(--violet);--c4:var(--red);--c5:var(--blue);--c6:var(--orange);--on-c1:#191919}
+[data-theme=forest]{--hero:#0a4a17;--c1:var(--green);--c2:var(--violet);--c3:var(--red);--c4:var(--blue);--c5:var(--orange);--c6:var(--aqua)}
+[data-theme=violet]{--hero:#38269a;--c1:var(--violet);--c2:var(--red);--c3:var(--blue);--c4:var(--orange);--c5:var(--aqua);--c6:var(--yellow)}
+[data-theme=cherry]{--hero:#8c1a24;--c1:var(--red);--c2:var(--blue);--c3:var(--orange);--c4:var(--aqua);--c5:var(--yellow);--c6:var(--pink);--on-c1:#191919}
+.dark[data-theme=violet],.dark[data-theme=ocean],.dark[data-theme=forest]{--on-c1:#111}
+[data-theme=ocean]:not(.dark){--primary:#1b64be}
+@theme inline{--font-sans:"Geist Variable",system-ui,sans-serif;--color-background:var(--background);--color-foreground:var(--foreground);--color-card:var(--card);--color-card-foreground:var(--card-foreground);--color-popover:var(--popover);--color-popover-foreground:var(--popover-foreground);--color-primary:var(--primary);--color-primary-foreground:var(--primary-foreground);--color-secondary:var(--secondary);--color-secondary-foreground:var(--secondary-foreground);--color-muted:var(--muted);--color-muted-foreground:var(--muted-foreground);--color-accent:var(--accent);--color-accent-foreground:var(--accent-foreground);--color-destructive:var(--destructive);--color-border:var(--border);--color-input:var(--input);--color-ring:var(--ring);--color-hero:var(--hero);--color-good:var(--good);--color-bad:var(--bad);--color-quiet:var(--quiet);--radius-sm:calc(var(--radius) - 4px);--radius-md:calc(var(--radius) - 2px);--radius-lg:var(--radius);--radius-xl:calc(var(--radius) + 4px)}
+*{border-color:var(--border)}
+body{background:var(--background);color:var(--foreground);font-family:var(--font-sans);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.grow-x{animation:gx .9s cubic-bezier(.2,.8,.2,1) both;transform-origin:left}@keyframes gx{from{transform:scaleX(0)}}
+.rise{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){.grow-x,.rise{animation:none}}
+@page{size:1200px 1697px;margin:0}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.no-print{display:none!important}[data-slot=card]{break-inside:avoid;box-shadow:none}.grow-x,.rise{animation:none}}
+/* Printers report a narrow page first, so hold the desktop columns the charts were drawn for */
+@media print{.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))!important}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))!important}.lg\:col-span-2{grid-column:span 2/span 2!important}.lg\:col-span-3{grid-column:span 3/span 3!important}}
